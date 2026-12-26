@@ -12,7 +12,7 @@
   "keywords": ["ipfs", "ens", "web3", "deploy", "decentralized"],
   "license": "MIT",
   "dependencies": {
-    "axios": "^1.7.9",
+    "axios": "^1.22.0",
     "chalk": "^4.1.2",
     "commander": "^12.1.0",
     "dotenv": "^16.4.7",
